@@ -1,0 +1,8 @@
+langgraph
+langchain
+langchain-openai
+google-cloud-bigquery
+python-dotenv
+pydantic
+pandas
+db-dtypes
