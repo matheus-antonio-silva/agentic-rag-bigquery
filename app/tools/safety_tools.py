@@ -18,8 +18,8 @@ def validate_read_only_sql(sql_query: str) -> tuple[bool, str | None]:
     upper_sql = sql_query.upper().strip()
 
     # Verifica se a query começa com SELECT
-    if not upper_sql.startswith("SELECT"):
-        return False, "A query precisa começar com SELECT."
+    if not (upper_sql.startswith("SELECT") or upper_sql.startswith("WITH")):
+        return False, "A query precisa começar com SELECT ou WITH."
 
     # Verifica se há comandos não permitidos
     for keyword in FORBIDDEN_KEYWORDS:
